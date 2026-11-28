@@ -1,55 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T05:05:38+09:00",
+  "generated_at": "2026-11-29T05:06:00+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 2,
+      "new_count": 3,
       "recent_count": 20,
       "species": [
         "アオリイカ",
         "タチウオ",
         "グレ"
       ],
-      "summary": "グレ・タチウオ・コウイカなど2件"
+      "summary": "タチウオ・メバル・グレなど3件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 13,
-      "recent_count": 36,
+      "new_count": 15,
+      "recent_count": 30,
       "species": [
-        "マダイ",
         "グレ",
+        "マダイ",
         "アオリイカ"
       ],
-      "summary": "マダイ・グレ・カワハギなど13件"
+      "summary": "アジ・マダイ・アオリイカなど15件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 14,
-      "recent_count": 31,
+      "new_count": 16,
+      "recent_count": 29,
       "species": [
         "チヌ",
-        "サバ",
-        "アジ"
+        "アジ",
+        "サバ"
       ],
-      "summary": "チヌ・サバ・ブリなど14件"
+      "summary": "チヌ・ブリ・サバなど16件"
     },
     {
       "id": "maizuru",
       "label": "舞鶴",
-      "new_count": 1,
+      "new_count": 4,
       "recent_count": 8,
       "species": [
-        "アオリイカ",
-        "エソ"
+        "アオリイカ"
       ],
-      "summary": "アオリイカなど1件"
+      "summary": "アオリイカなど4件"
     },
     {
       "id": "kyotango",
@@ -65,30 +64,29 @@
     {
       "id": "wakasa",
       "label": "若狭",
-      "new_count": 3,
-      "recent_count": 7,
+      "new_count": 6,
+      "recent_count": 8,
       "species": [
-        "アオリイカ",
-        "タコ"
+        "アオリイカ"
       ],
-      "summary": "アオリイカ・タコなど3件"
+      "summary": "アオリイカなど6件"
     },
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 9,
-      "recent_count": 22,
+      "new_count": 6,
+      "recent_count": 18,
       "species": [
-        "アジ",
         "アオリイカ",
-        "タチウオ"
+        "アジ",
+        "グレ"
       ],
-      "summary": "アジ・タチウオ・チヌなど9件"
+      "summary": "アジ・アオリイカ・グレなど6件"
     }
   ],
   "sources": {
     "success": 25,
     "failed": 0,
-    "articles": 44
+    "articles": 59
   }
 }
