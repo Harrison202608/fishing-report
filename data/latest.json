@@ -1,92 +1,92 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T05:06:00+09:00",
+  "generated_at": "2026-11-30T05:05:42+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 3,
+      "new_count": 9,
       "recent_count": 20,
       "species": [
         "アオリイカ",
-        "タチウオ",
-        "グレ"
+        "グレ",
+        "アジ"
       ],
-      "summary": "タチウオ・メバル・グレなど3件"
+      "summary": "アオリイカ・アジ・グレなど9件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 15,
+      "new_count": 9,
       "recent_count": 30,
       "species": [
-        "グレ",
-        "マダイ",
-        "アオリイカ"
+        "チヌ",
+        "アオリイカ",
+        "メバル"
       ],
-      "summary": "アジ・マダイ・アオリイカなど15件"
+      "summary": "コブダイ・チヌ・アジなど9件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 16,
-      "recent_count": 29,
+      "new_count": 18,
+      "recent_count": 31,
       "species": [
-        "チヌ",
         "アジ",
+        "チヌ",
         "サバ"
       ],
-      "summary": "チヌ・ブリ・サバなど16件"
+      "summary": "チヌ・サッパ・サバなど18件"
     },
     {
       "id": "maizuru",
       "label": "舞鶴",
-      "new_count": 4,
+      "new_count": 0,
       "recent_count": 8,
       "species": [
         "アオリイカ"
       ],
-      "summary": "アオリイカなど4件"
+      "summary": "新着なし。直近14日はアオリイカなど8件"
     },
     {
       "id": "kyotango",
       "label": "京丹後",
       "new_count": 0,
-      "recent_count": 5,
+      "recent_count": 6,
       "species": [
         "アオリイカ",
         "コウイカ"
       ],
-      "summary": "新着なし。直近14日はアオリイカ・コウイカなど5件"
+      "summary": "新着なし。直近14日はアオリイカ・コウイカなど6件"
     },
     {
       "id": "wakasa",
       "label": "若狭",
-      "new_count": 6,
+      "new_count": 0,
       "recent_count": 8,
       "species": [
         "アオリイカ"
       ],
-      "summary": "アオリイカなど6件"
+      "summary": "新着なし。直近14日はアオリイカなど8件"
     },
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 6,
-      "recent_count": 18,
+      "new_count": 2,
+      "recent_count": 24,
       "species": [
         "アオリイカ",
         "アジ",
-        "グレ"
+        "チヌ"
       ],
-      "summary": "アジ・アオリイカ・グレなど6件"
+      "summary": "アジ・チヌ・イスズミなど2件"
     }
   ],
   "sources": {
     "success": 25,
     "failed": 0,
-    "articles": 59
+    "articles": 46
   }
 }
