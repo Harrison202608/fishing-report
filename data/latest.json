@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T05:05:42+09:00",
+  "generated_at": "2026-12-01T05:05:37+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 9,
+      "new_count": 6,
       "recent_count": 20,
       "species": [
         "アオリイカ",
-        "グレ",
-        "アジ"
+        "アジ",
+        "グレ"
       ],
-      "summary": "アオリイカ・アジ・グレなど9件"
+      "summary": "アオリイカ・アジ・タチウオなど6件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 9,
-      "recent_count": 30,
+      "new_count": 10,
+      "recent_count": 25,
       "species": [
-        "チヌ",
         "アオリイカ",
-        "メバル"
+        "コブダイ",
+        "アジ"
       ],
-      "summary": "コブダイ・チヌ・アジなど9件"
+      "summary": "コブダイ・アジ・グレなど10件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 18,
-      "recent_count": 31,
+      "new_count": 14,
+      "recent_count": 32,
       "species": [
         "アジ",
-        "チヌ",
-        "サバ"
+        "サバ",
+        "グレ"
       ],
-      "summary": "チヌ・サッパ・サバなど18件"
+      "summary": "サバ・アジ・グレなど14件"
     },
     {
       "id": "maizuru",
@@ -54,12 +54,12 @@
       "id": "kyotango",
       "label": "京丹後",
       "new_count": 0,
-      "recent_count": 6,
+      "recent_count": 3,
       "species": [
-        "アオリイカ",
-        "コウイカ"
+        "コウイカ",
+        "アオリイカ"
       ],
-      "summary": "新着なし。直近14日はアオリイカ・コウイカなど6件"
+      "summary": "新着なし。直近14日はコウイカ・アオリイカなど3件"
     },
     {
       "id": "wakasa",
@@ -74,19 +74,19 @@
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 2,
-      "recent_count": 24,
+      "new_count": 8,
+      "recent_count": 25,
       "species": [
-        "アオリイカ",
         "アジ",
+        "アオリイカ",
         "チヌ"
       ],
-      "summary": "アジ・チヌ・イスズミなど2件"
+      "summary": "アジ・アオリイカ・コウイカなど8件"
     }
   ],
   "sources": {
-    "success": 25,
-    "failed": 0,
-    "articles": 46
+    "success": 24,
+    "failed": 1,
+    "articles": 40
   }
 }
