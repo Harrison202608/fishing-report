@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T05:05:46+09:00",
+  "generated_at": "2026-12-04T05:05:34+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 4,
+      "new_count": 2,
       "recent_count": 19,
       "species": [
         "アオリイカ",
-        "グレ",
-        "タチウオ"
+        "タチウオ",
+        "サバ"
       ],
-      "summary": "アオリイカなど4件"
+      "summary": "サバ・アジ・カレイなど2件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 14,
-      "recent_count": 35,
+      "new_count": 11,
+      "recent_count": 36,
       "species": [
-        "チヌ",
         "マダイ",
-        "グレ"
+        "メバル",
+        "チヌ"
       ],
-      "summary": "カレイ・アジ・チヌなど14件"
+      "summary": "マダイ・アジ・サバなど11件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 11,
+      "new_count": 15,
       "recent_count": 31,
       "species": [
-        "チヌ",
         "アジ",
-        "サバ"
+        "ブリ",
+        "チヌ"
       ],
-      "summary": "チヌ・グレ・サバなど11件"
+      "summary": "アジ・ブリ・サゴシなど15件"
     },
     {
       "id": "maizuru",
@@ -53,40 +53,40 @@
     {
       "id": "kyotango",
       "label": "京丹後",
-      "new_count": 1,
+      "new_count": 0,
       "recent_count": 7,
       "species": [
         "アオリイカ",
         "コウイカ"
       ],
-      "summary": "アオリイカなど1件"
+      "summary": "新着なし。直近14日はアオリイカ・コウイカなど7件"
     },
     {
       "id": "wakasa",
       "label": "若狭",
-      "new_count": 2,
+      "new_count": 0,
       "recent_count": 8,
       "species": [
         "アオリイカ"
       ],
-      "summary": "アオリイカなど2件"
+      "summary": "新着なし。直近14日はアオリイカなど8件"
     },
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 8,
-      "recent_count": 23,
+      "new_count": 2,
+      "recent_count": 17,
       "species": [
         "アオリイカ",
-        "アジ",
-        "チヌ"
+        "チヌ",
+        "コウイカ"
       ],
-      "summary": "アジ・コウイカ・ヒラメなど8件"
+      "summary": "コウイカ・アジ・チヌなど2件"
     }
   ],
   "sources": {
     "success": 25,
     "failed": 0,
-    "articles": 43
+    "articles": 34
   }
 }
