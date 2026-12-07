@@ -1,92 +1,92 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T05:05:05+09:00",
+  "generated_at": "2026-12-08T05:05:07+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 4,
-      "recent_count": 18,
+      "new_count": 1,
+      "recent_count": 16,
       "species": [
         "アオリイカ",
         "サバ",
-        "アジ"
+        "グレ"
       ],
-      "summary": "メバル・グレ・アコウなど4件"
+      "summary": "タチウオなど1件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 7,
-      "recent_count": 27,
+      "new_count": 6,
+      "recent_count": 30,
       "species": [
+        "カサゴ",
         "グレ",
-        "メバル",
-        "アオリイカ"
+        "メバル"
       ],
-      "summary": "アジ・チヌ・ウマズラハギなど7件"
+      "summary": "アジ・カサゴ・コブダイなど6件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 16,
+      "new_count": 9,
       "recent_count": 30,
       "species": [
-        "チヌ",
         "アジ",
-        "ブリ"
+        "チヌ",
+        "サバ"
       ],
-      "summary": "チヌ・アジ・サバなど16件"
+      "summary": "アジ・チヌ・ブリなど9件"
     },
     {
       "id": "maizuru",
       "label": "舞鶴",
-      "new_count": 0,
+      "new_count": 1,
       "recent_count": 8,
       "species": [
         "アオリイカ",
         "スズキ"
       ],
-      "summary": "新着なし。直近14日はアオリイカ・スズキなど8件"
+      "summary": "アオリイカなど1件"
     },
     {
       "id": "kyotango",
       "label": "京丹後",
-      "new_count": 0,
+      "new_count": 1,
       "recent_count": 8,
       "species": [
         "アオリイカ"
       ],
-      "summary": "新着なし。直近14日はアオリイカなど8件"
+      "summary": "アオリイカなど1件"
     },
     {
       "id": "wakasa",
       "label": "若狭",
-      "new_count": 2,
+      "new_count": 1,
       "recent_count": 7,
       "species": [
         "アオリイカ"
       ],
-      "summary": "アオリイカなど2件"
+      "summary": "アオリイカなど1件"
     },
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 5,
-      "recent_count": 31,
+      "new_count": 4,
+      "recent_count": 29,
       "species": [
         "アジ",
         "チヌ",
         "アオリイカ"
       ],
-      "summary": "チヌ・メッキ・アジなど5件"
+      "summary": "アジ・チヌなど4件"
     }
   ],
   "sources": {
     "success": 25,
     "failed": 0,
-    "articles": 44
+    "articles": 26
   }
 }
