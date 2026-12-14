@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T05:05:03+09:00",
+  "generated_at": "2026-12-15T05:05:01+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 9,
-      "recent_count": 16,
+      "new_count": 3,
+      "recent_count": 17,
       "species": [
         "アオリイカ",
         "アジ",
-        "サバ"
+        "タチウオ"
       ],
-      "summary": "アオリイカ・アジ・サバなど9件"
+      "summary": "タチウオ・グレ・アオリイカなど3件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 15,
-      "recent_count": 30,
+      "new_count": 19,
+      "recent_count": 33,
       "species": [
-        "メバル",
-        "グレ",
-        "コブダイ"
+        "マダイ",
+        "アジ",
+        "メバル"
       ],
-      "summary": "メバル・マダイ・ハマチなど15件"
+      "summary": "マダイ・アジ・メバルなど19件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 22,
+      "new_count": 10,
       "recent_count": 31,
       "species": [
         "アジ",
         "チヌ",
         "サバ"
       ],
-      "summary": "チヌ・アジ・サバなど22件"
+      "summary": "アジ・マダイ・チヌなど10件"
     },
     {
       "id": "maizuru",
@@ -54,12 +54,12 @@
     {
       "id": "kyotango",
       "label": "京丹後",
-      "new_count": 3,
+      "new_count": 0,
       "recent_count": 8,
       "species": [
         "アオリイカ"
       ],
-      "summary": "アオリイカなど3件"
+      "summary": "新着なし。直近14日はアオリイカなど8件"
     },
     {
       "id": "wakasa",
@@ -74,19 +74,19 @@
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 11,
-      "recent_count": 33,
+      "new_count": 6,
+      "recent_count": 36,
       "species": [
         "アジ",
         "チヌ",
-        "アオリイカ"
+        "グレ"
       ],
-      "summary": "チヌ・アオリイカ・カサゴなど11件"
+      "summary": "グレ・アジ・マダイなど6件"
     }
   ],
   "sources": {
     "success": 25,
     "failed": 0,
-    "articles": 60
+    "articles": 38
   }
 }
