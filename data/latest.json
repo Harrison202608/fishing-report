@@ -7,38 +7,38 @@
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 3,
-      "recent_count": 17,
+      "new_count": 2,
+      "recent_count": 16,
       "species": [
         "アオリイカ",
         "アジ",
         "タチウオ"
       ],
-      "summary": "タチウオ・グレ・アオリイカなど3件"
+      "summary": "タチウオ・グレ・アオリイカなど2件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 19,
-      "recent_count": 33,
+      "new_count": 13,
+      "recent_count": 27,
       "species": [
-        "マダイ",
-        "アジ",
+        "グレ",
+        "コブダイ",
         "メバル"
       ],
-      "summary": "マダイ・アジ・メバルなど19件"
+      "summary": "マダイ・コブダイ・アイナメなど13件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 10,
-      "recent_count": 31,
+      "new_count": 9,
+      "recent_count": 30,
       "species": [
         "アジ",
         "チヌ",
         "サバ"
       ],
-      "summary": "アジ・マダイ・チヌなど10件"
+      "summary": "サッパ・アジ・チヌなど9件"
     },
     {
       "id": "maizuru",
@@ -74,14 +74,14 @@
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 6,
-      "recent_count": 36,
+      "new_count": 2,
+      "recent_count": 30,
       "species": [
         "アジ",
         "チヌ",
-        "グレ"
+        "アオリイカ"
       ],
-      "summary": "グレ・アジ・マダイなど6件"
+      "summary": "アジなど2件"
     }
   ],
   "sources": {
