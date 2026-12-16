@@ -1,65 +1,66 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T05:05:08+09:00",
+  "generated_at": "2026-12-17T05:05:08+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 3,
+      "new_count": 1,
       "recent_count": 17,
       "species": [
         "アオリイカ",
-        "タチウオ",
-        "グレ"
+        "グレ",
+        "タチウオ"
       ],
-      "summary": "タチウオ・グレ・ヒラスズキなど3件"
+      "summary": "アオリイカなど1件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 9,
-      "recent_count": 29,
+      "new_count": 6,
+      "recent_count": 34,
       "species": [
         "グレ",
         "メバル",
         "コブダイ"
       ],
-      "summary": "グレ・メバル・コブダイなど9件"
+      "summary": "小鯛・グレ・コブダイなど6件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 16,
+      "new_count": 20,
       "recent_count": 30,
       "species": [
         "アジ",
-        "チヌ",
-        "サバ"
+        "サバ",
+        "チヌ"
       ],
-      "summary": "チヌ・サバ・アジなど16件"
+      "summary": "チヌ・アジ・サバなど20件"
     },
     {
       "id": "maizuru",
       "label": "舞鶴",
-      "new_count": 0,
-      "recent_count": 8,
+      "new_count": 2,
+      "recent_count": 9,
       "species": [
         "アオリイカ",
-        "スズキ"
+        "スズキ",
+        "タコ"
       ],
-      "summary": "新着なし。直近14日はアオリイカ・スズキなど8件"
+      "summary": "アオリイカ・タコなど2件"
     },
     {
       "id": "kyotango",
       "label": "京丹後",
-      "new_count": 0,
+      "new_count": 1,
       "recent_count": 8,
       "species": [
         "アオリイカ"
       ],
-      "summary": "新着なし。直近14日はアオリイカなど8件"
+      "summary": "アオリイカなど1件"
     },
     {
       "id": "wakasa",
@@ -74,19 +75,19 @@
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 3,
-      "recent_count": 19,
+      "new_count": 6,
+      "recent_count": 18,
       "species": [
-        "アオリイカ",
         "アジ",
-        "チヌ"
+        "アオリイカ",
+        "チャリコ"
       ],
-      "summary": "アジ・サバなど3件"
+      "summary": "アジ・チャリコなど6件"
     }
   ],
   "sources": {
     "success": 24,
     "failed": 1,
-    "articles": 35
+    "articles": 41
   }
 }
