@@ -1,87 +1,93 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T05:05:10+09:00",
+  "generated_at": "2026-12-19T05:10:51+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 1,
-      "recent_count": 8,
+      "new_count": 8,
+      "recent_count": 19,
       "species": [
-        "タチウオ",
+        "アオリイカ",
         "アジ",
-        "グレ"
+        "タチウオ"
       ],
-      "summary": "カレイ・マダイ・タチウオなど1件"
+      "summary": "アジ・サバ・メバルなど8件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 3,
-      "recent_count": 21,
+      "new_count": 9,
+      "recent_count": 31,
       "species": [
         "グレ",
         "メバル",
         "コブダイ"
       ],
-      "summary": "アジ・サバ・カサゴなど3件"
+      "summary": "チャリコ・コブダイ・ベラなど9件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 23,
-      "recent_count": 29,
+      "new_count": 17,
+      "recent_count": 30,
       "species": [
         "チヌ",
         "サバ",
         "アジ"
       ],
-      "summary": "チヌ・イワシ・サバなど23件"
+      "summary": "サバ・アジ・チヌなど17件"
     },
     {
       "id": "maizuru",
       "label": "舞鶴",
       "new_count": 0,
-      "recent_count": 1,
+      "recent_count": 5,
       "species": [
-        "スズキ"
+        "アオリイカ",
+        "スズキ",
+        "タコ"
       ],
-      "summary": "新着なし。直近14日はスズキなど1件"
+      "summary": "新着なし。直近14日はアオリイカ・スズキ・タコなど5件"
     },
     {
       "id": "kyotango",
       "label": "京丹後",
       "new_count": 0,
-      "recent_count": 0,
-      "species": [],
-      "summary": "登録情報源で直近14日の情報を確認できませんでした"
+      "recent_count": 7,
+      "species": [
+        "アオリイカ"
+      ],
+      "summary": "新着なし。直近14日はアオリイカなど7件"
     },
     {
       "id": "wakasa",
       "label": "若狭",
       "new_count": 0,
-      "recent_count": 0,
-      "species": [],
-      "summary": "登録情報源で直近14日の情報を確認できませんでした"
+      "recent_count": 6,
+      "species": [
+        "アオリイカ"
+      ],
+      "summary": "新着なし。直近14日はアオリイカなど6件"
     },
     {
       "id": "wakayama",
       "label": "和歌山市",
       "new_count": 3,
-      "recent_count": 11,
+      "recent_count": 25,
       "species": [
         "アジ",
-        "チャリコ",
-        "ヘダイ"
+        "アオリイカ",
+        "チヌ"
       ],
-      "summary": "アジ・ヘダイ・チャリコなど3件"
+      "summary": "アジ・タチウオ・アオリイカなど3件"
     }
   ],
   "sources": {
-    "success": 24,
-    "failed": 1,
-    "articles": 40
+    "success": 25,
+    "failed": 0,
+    "articles": 41
   }
 }
