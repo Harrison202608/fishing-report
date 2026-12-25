@@ -1,50 +1,50 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T05:05:18+09:00",
+  "generated_at": "2026-12-26T05:05:09+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 6,
-      "recent_count": 20,
+      "new_count": 2,
+      "recent_count": 21,
       "species": [
         "アオリイカ",
         "アジ",
-        "メバル"
+        "サバ"
       ],
-      "summary": "アオリイカ・タチウオ・タケノコメバルなど6件"
+      "summary": "サバ・チヌ・グレなど2件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 4,
-      "recent_count": 33,
+      "new_count": 7,
+      "recent_count": 31,
       "species": [
         "メバル",
-        "グレ",
-        "マダイ"
+        "マダイ",
+        "コブダイ"
       ],
-      "summary": "アジ・マダイ・ハマチなど4件"
+      "summary": "アジ・メバル・マダイなど7件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 20,
+      "new_count": 22,
       "recent_count": 31,
       "species": [
         "チヌ",
-        "アジ",
-        "サバ"
+        "サバ",
+        "アジ"
       ],
-      "summary": "チヌ・キビレ・コノシロなど20件"
+      "summary": "チヌ・サバ・アジなど22件"
     },
     {
       "id": "maizuru",
       "label": "舞鶴",
       "new_count": 1,
-      "recent_count": 7,
+      "recent_count": 9,
       "species": [
         "アオリイカ",
         "スズキ",
@@ -65,29 +65,29 @@
     {
       "id": "wakasa",
       "label": "若狭",
-      "new_count": 1,
+      "new_count": 0,
       "recent_count": 8,
       "species": [
         "アオリイカ"
       ],
-      "summary": "アオリイカなど1件"
+      "summary": "新着なし。直近14日はアオリイカなど8件"
     },
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 4,
-      "recent_count": 24,
+      "new_count": 5,
+      "recent_count": 25,
       "species": [
         "アオリイカ",
         "チヌ",
         "アジ"
       ],
-      "summary": "アジ・アイゴ・カサゴなど4件"
+      "summary": "カサゴ・メジロ・メバルなど5件"
     }
   ],
   "sources": {
     "success": 25,
     "failed": 0,
-    "articles": 40
+    "articles": 51
   }
 }
