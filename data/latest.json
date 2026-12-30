@@ -1,44 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T05:05:14+09:00",
+  "generated_at": "2026-12-31T05:05:18+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 4,
+      "new_count": 0,
       "recent_count": 22,
       "species": [
         "アオリイカ",
         "アジ",
         "アコウ"
       ],
-      "summary": "アオリイカ・アナゴ・アジなど4件"
+      "summary": "新着なし。直近14日はアオリイカ・アジ・アコウなど22件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 10,
-      "recent_count": 28,
+      "new_count": 5,
+      "recent_count": 31,
       "species": [
-        "コブダイ",
         "メバル",
-        "ツツイカ"
+        "コブダイ",
+        "カサゴ"
       ],
-      "summary": "メバル・コブダイ・ツツイカなど10件"
+      "summary": "カサゴ・メバル・カレイなど5件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 17,
+      "new_count": 13,
       "recent_count": 31,
       "species": [
         "チヌ",
-        "ブリ",
-        "サバ"
+        "サバ",
+        "ブリ"
       ],
-      "summary": "チヌ・ブリ・サバなど17件"
+      "summary": "チヌ・アジ・サバなど13件"
     },
     {
       "id": "maizuru",
@@ -74,19 +74,19 @@
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 9,
-      "recent_count": 27,
+      "new_count": 3,
+      "recent_count": 25,
       "species": [
         "グレ",
         "アオリイカ",
-        "アジ"
+        "チヌ"
       ],
-      "summary": "アジ・グレ・サバなど9件"
+      "summary": "アジ・コウイカなど3件"
     }
   ],
   "sources": {
     "success": 25,
     "failed": 0,
-    "articles": 43
+    "articles": 29
   }
 }
