@@ -1,65 +1,65 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T05:05:18+09:00",
+  "generated_at": "2027-01-01T05:05:11+09:00",
   "status": "ok",
   "page_url": "https://harrison202608.github.io/fishing-report/",
   "areas": [
     {
       "id": "awaji",
       "label": "淡路島",
-      "new_count": 0,
-      "recent_count": 22,
+      "new_count": 1,
+      "recent_count": 20,
       "species": [
         "アオリイカ",
         "アジ",
-        "アコウ"
+        "サバ"
       ],
-      "summary": "新着なし。直近14日はアオリイカ・アジ・アコウなど22件"
+      "summary": "ヒラメ・タケノコメバル・メバルなど1件"
     },
     {
       "id": "suma_akashi",
       "label": "須磨〜明石",
-      "new_count": 5,
-      "recent_count": 31,
+      "new_count": 1,
+      "recent_count": 20,
       "species": [
+        "ツツイカ",
         "メバル",
-        "コブダイ",
         "カサゴ"
       ],
-      "summary": "カサゴ・メバル・カレイなど5件"
+      "summary": "アコウなど1件"
     },
     {
       "id": "hanshinkan",
       "label": "阪神間",
-      "new_count": 13,
-      "recent_count": 31,
+      "new_count": 1,
+      "recent_count": 28,
       "species": [
         "チヌ",
         "サバ",
-        "ブリ"
+        "アジ"
       ],
-      "summary": "チヌ・アジ・サバなど13件"
+      "summary": "チヌなど1件"
     },
     {
       "id": "maizuru",
       "label": "舞鶴",
       "new_count": 0,
-      "recent_count": 7,
+      "recent_count": 6,
       "species": [
         "アオリイカ",
         "スズキ"
       ],
-      "summary": "新着なし。直近14日はアオリイカ・スズキなど7件"
+      "summary": "新着なし。直近14日はアオリイカ・スズキなど6件"
     },
     {
       "id": "kyotango",
       "label": "京丹後",
-      "new_count": 0,
+      "new_count": 2,
       "recent_count": 8,
       "species": [
         "アオリイカ"
       ],
-      "summary": "新着なし。直近14日はアオリイカなど8件"
+      "summary": "アオリイカなど2件"
     },
     {
       "id": "wakasa",
@@ -74,19 +74,19 @@
     {
       "id": "wakayama",
       "label": "和歌山市",
-      "new_count": 3,
+      "new_count": 1,
       "recent_count": 25,
       "species": [
         "グレ",
         "アオリイカ",
         "チヌ"
       ],
-      "summary": "アジ・コウイカなど3件"
+      "summary": "タチウオなど1件"
     }
   ],
   "sources": {
-    "success": 25,
-    "failed": 0,
-    "articles": 29
+    "success": 24,
+    "failed": 1,
+    "articles": 14
   }
 }
